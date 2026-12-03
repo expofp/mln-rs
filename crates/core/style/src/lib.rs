@@ -49,7 +49,7 @@
 //!   spec.
 
 #![warn(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
-#![cfg_attr(not(test), warn(clippy::unreachable))]
+#![cfg_attr(not(test), warn(clippy::unreachable, clippy::print_stdout, clippy::print_stderr))]
 
 #[cfg(target_os = "android")]
 pub mod android;
@@ -86,6 +86,7 @@ pub mod size;
 pub mod sky;
 #[rustfmt::skip]
 mod sky_properties;
+pub mod sort;
 pub mod source;
 pub mod sources;
 pub mod sprite;
